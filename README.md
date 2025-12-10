@@ -1,5 +1,4 @@
-# Keep Silk Open!
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z7AO1BI)
+# Keep Silk Open (forked from DaGammla)!
 ## What is this?
 
 On Amazon Echo Show devices, there currently is only one browser available. The Silk browser.
